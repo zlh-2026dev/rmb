@@ -1,0 +1,611 @@
+{
+  "keyword": "键盘",
+  "stats": {
+    "count": 24,
+    "min_price": 133.96,
+    "max_price": 1669.25,
+    "mean_price": 704.58,
+    "median_price": 667.29,
+    "std_price": 382.36
+  },
+  "platform_breakdown": [
+    {
+      "platform": "pdd",
+      "platform_name": "拼多多",
+      "count": 8,
+      "min_price": 133.96,
+      "avg_price": 577.6
+    },
+    {
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "count": 8,
+      "min_price": 224.62,
+      "avg_price": 709.51
+    },
+    {
+      "platform": "jd",
+      "platform_name": "京东",
+      "count": 8,
+      "min_price": 226.25,
+      "avg_price": 826.64
+    }
+  ],
+  "price_distribution": [
+    {
+      "range": "134-262",
+      "count": 3
+    },
+    {
+      "range": "262-390",
+      "count": 3
+    },
+    {
+      "range": "390-518",
+      "count": 1
+    },
+    {
+      "range": "518-646",
+      "count": 4
+    },
+    {
+      "range": "646-774",
+      "count": 6
+    },
+    {
+      "range": "774-902",
+      "count": 1
+    },
+    {
+      "range": "902-1030",
+      "count": 0
+    },
+    {
+      "range": "1030-1157",
+      "count": 3
+    },
+    {
+      "range": "1157-1285",
+      "count": 1
+    },
+    {
+      "range": "1285-1413",
+      "count": 1
+    },
+    {
+      "range": "1413-1541",
+      "count": 0
+    },
+    {
+      "range": "1541-1669",
+      "count": 1
+    }
+  ],
+  "top_recommendations": [
+    {
+      "name": "珂芝 K75 快银轴",
+      "platform": "淘宝",
+      "price": 383.91,
+      "score": 84.0,
+      "recommendation": "强烈推荐",
+      "tags": [
+        "服务好",
+        "热销",
+        "降价55%"
+      ]
+    },
+    {
+      "name": "VGN N75 Pro 蒸汽波轴",
+      "platform": "京东",
+      "price": 226.25,
+      "score": 75.7,
+      "recommendation": "推荐",
+      "tags": [
+        "热销",
+        "降价53%",
+        "官方"
+      ]
+    },
+    {
+      "name": "Keychron K8 Pro 茶轴",
+      "platform": "京东",
+      "price": 663.23,
+      "score": 63.0,
+      "recommendation": "可以考虑",
+      "tags": [
+        "服务好",
+        "降价39%",
+        "官方"
+      ]
+    },
+    {
+      "name": "珂芝 K75 快银轴",
+      "platform": "拼多多",
+      "price": 304.7,
+      "score": 60.1,
+      "recommendation": "可以考虑",
+      "tags": [
+        "降价30%"
+      ]
+    },
+    {
+      "name": "珂芝 K75 快银轴",
+      "platform": "京东",
+      "price": 442.37,
+      "score": 59.6,
+      "recommendation": "可以考虑",
+      "tags": [
+        "降价21%"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "platform": "pdd",
+      "platform_name": "拼多多",
+      "platform_color": "#e02e24",
+      "name": "VGN N75 Pro 蒸汽波轴",
+      "price": 133.96,
+      "original_price": 515.04,
+      "sales_count": 344,
+      "shop_name": "VG折扣店",
+      "shop_rating": 4.0,
+      "url": "https://mobile.yangkeduo.com/search_result.html?search_key=键盘",
+      "comments_count": 34,
+      "shipping": "包邮",
+      "tags": [
+        "降价73%"
+      ],
+      "score": 50.1,
+      "recommendation": "可以考虑"
+    },
+    {
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "platform_color": "#ff5000",
+      "name": "VGN N75 Pro 蒸汽波轴",
+      "price": 224.62,
+      "original_price": 648.87,
+      "sales_count": 390,
+      "shop_name": "VG旗舰店",
+      "shop_rating": 4.4,
+      "url": "https://s.taobao.com/search?q=键盘",
+      "comments_count": 56,
+      "shipping": "包邮",
+      "tags": [
+        "降价65%",
+        "官方"
+      ],
+      "score": 59.2,
+      "recommendation": "可以考虑"
+    },
+    {
+      "platform": "jd",
+      "platform_name": "京东",
+      "platform_color": "#e4393c",
+      "name": "VGN N75 Pro 蒸汽波轴",
+      "price": 226.25,
+      "original_price": 484.27,
+      "sales_count": 26250,
+      "shop_name": "VG旗舰店",
+      "shop_rating": 4.5,
+      "url": "https://search.jd.com/Search?keyword=键盘",
+      "comments_count": 1888,
+      "shipping": "包邮",
+      "tags": [
+        "热销",
+        "降价53%",
+        "官方"
+      ],
+      "score": 75.7,
+      "recommendation": "推荐"
+    },
+    {
+      "platform": "pdd",
+      "platform_name": "拼多多",
+      "platform_color": "#e02e24",
+      "name": "珂芝 K75 快银轴",
+      "price": 304.7,
+      "original_price": 435.78,
+      "sales_count": 332,
+      "shop_name": "珂芝优选店",
+      "shop_rating": 4.5,
+      "url": "https://mobile.yangkeduo.com/search_result.html?search_key=键盘",
+      "comments_count": 26,
+      "shipping": "包邮",
+      "tags": [
+        "降价30%"
+      ],
+      "score": 60.1,
+      "recommendation": "可以考虑"
+    },
+    {
+      "platform": "pdd",
+      "platform_name": "拼多多",
+      "platform_color": "#e02e24",
+      "name": "Keychron K8 Pro 红轴",
+      "price": 370.19,
+      "original_price": 651.56,
+      "sales_count": 1981,
+      "shop_name": "Ke折扣店",
+      "shop_rating": 4.2,
+      "url": "https://mobile.yangkeduo.com/search_result.html?search_key=键盘",
+      "comments_count": 284,
+      "shipping": "包邮",
+      "tags": [
+        "降价43%"
+      ],
+      "score": 51.1,
+      "recommendation": "可以考虑"
+    },
+    {
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "platform_color": "#ff5000",
+      "name": "珂芝 K75 快银轴",
+      "price": 383.91,
+      "original_price": 862.98,
+      "sales_count": 27626,
+      "shop_name": "珂芝专营店",
+      "shop_rating": 4.9,
+      "url": "https://s.taobao.com/search?q=键盘",
+      "comments_count": 2276,
+      "shipping": "包邮",
+      "tags": [
+        "服务好",
+        "热销",
+        "降价55%"
+      ],
+      "score": 84.0,
+      "recommendation": "强烈推荐"
+    },
+    {
+      "platform": "jd",
+      "platform_name": "京东",
+      "platform_color": "#e4393c",
+      "name": "珂芝 K75 快银轴",
+      "price": 442.37,
+      "original_price": 565.56,
+      "sales_count": 7749,
+      "shop_name": "珂芝专卖店",
+      "shop_rating": 4.6,
+      "url": "https://search.jd.com/Search?keyword=键盘",
+      "comments_count": 1113,
+      "shipping": "包邮",
+      "tags": [
+        "降价21%"
+      ],
+      "score": 59.6,
+      "recommendation": "可以考虑"
+    },
+    {
+      "platform": "pdd",
+      "platform_name": "拼多多",
+      "platform_color": "#e02e24",
+      "name": "Cherry MX 3.0S 青轴",
+      "price": 547.14,
+      "original_price": 728.2,
+      "sales_count": 212,
+      "shop_name": "Ch工厂店",
+      "shop_rating": 4.3,
+      "url": "https://mobile.yangkeduo.com/search_result.html?search_key=键盘",
+      "comments_count": 10,
+      "shipping": "包邮",
+      "tags": [
+        "降价24%"
+      ],
+      "score": 46.4,
+      "recommendation": "一般"
+    },
+    {
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "platform_color": "#ff5000",
+      "name": "Keychron K8 Pro 茶轴",
+      "price": 548.56,
+      "original_price": 827.85,
+      "sales_count": 156,
+      "shop_name": "Ke小店",
+      "shop_rating": 4.3,
+      "url": "https://s.taobao.com/search?q=键盘",
+      "comments_count": 10,
+      "shipping": "包邮",
+      "tags": [
+        "降价33%"
+      ],
+      "score": 48.9,
+      "recommendation": "一般"
+    },
+    {
+      "platform": "pdd",
+      "platform_name": "拼多多",
+      "platform_color": "#e02e24",
+      "name": "达尔优 A98 天空轴",
+      "price": 565.9,
+      "original_price": 909.37,
+      "sales_count": 485,
+      "shop_name": "达尔优选店",
+      "shop_rating": 4.3,
+      "url": "https://mobile.yangkeduo.com/search_result.html?search_key=键盘",
+      "comments_count": 65,
+      "shipping": "包邮",
+      "tags": [
+        "降价37%"
+      ],
+      "score": 48.7,
+      "recommendation": "一般"
+    },
+    {
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "platform_color": "#ff5000",
+      "name": "Cherry MX 3.0S 青轴",
+      "price": 624.11,
+      "original_price": 1009.36,
+      "sales_count": 5509,
+      "shop_name": "Ch全球购",
+      "shop_rating": 4.6,
+      "url": "https://s.taobao.com/search?q=键盘",
+      "comments_count": 770,
+      "shipping": "包邮",
+      "tags": [
+        "降价38%"
+      ],
+      "score": 58.3,
+      "recommendation": "可以考虑"
+    },
+    {
+      "platform": "jd",
+      "platform_name": "京东",
+      "platform_color": "#e4393c",
+      "name": "Keychron K8 Pro 茶轴",
+      "price": 663.23,
+      "original_price": 1104.42,
+      "sales_count": 316,
+      "shop_name": "Ke旗舰店",
+      "shop_rating": 4.9,
+      "url": "https://search.jd.com/Search?keyword=键盘",
+      "comments_count": 26,
+      "shipping": "包邮",
+      "tags": [
+        "服务好",
+        "降价39%",
+        "官方"
+      ],
+      "score": 63.0,
+      "recommendation": "可以考虑"
+    },
+    {
+      "platform": "jd",
+      "platform_name": "京东",
+      "platform_color": "#e4393c",
+      "name": "Cherry MX 3.0S 茶轴",
+      "price": 671.34,
+      "original_price": 948.75,
+      "sales_count": 432,
+      "shop_name": "京东自营",
+      "shop_rating": 4.3,
+      "url": "https://search.jd.com/Search?keyword=键盘",
+      "comments_count": 51,
+      "shipping": "包邮",
+      "tags": [
+        "自营",
+        "降价29%"
+      ],
+      "score": 55.8,
+      "recommendation": "可以考虑"
+    },
+    {
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "platform_color": "#ff5000",
+      "name": "达尔优 A98 天空轴",
+      "price": 683.8,
+      "original_price": 962.26,
+      "sales_count": 7234,
+      "shop_name": "达尔小店",
+      "shop_rating": 4.3,
+      "url": "https://s.taobao.com/search?q=键盘",
+      "comments_count": 728,
+      "shipping": "包邮",
+      "tags": [
+        "降价28%"
+      ],
+      "score": 49.0,
+      "recommendation": "一般"
+    },
+    {
+      "platform": "jd",
+      "platform_name": "京东",
+      "platform_color": "#e4393c",
+      "name": "达尔优 A98 天空轴",
+      "price": 716.76,
+      "original_price": 869.31,
+      "sales_count": 219,
+      "shop_name": "达尔旗舰店",
+      "shop_rating": 4.5,
+      "url": "https://search.jd.com/Search?keyword=键盘",
+      "comments_count": 29,
+      "shipping": "包邮",
+      "tags": [
+        "降价17%",
+        "官方"
+      ],
+      "score": 44.4,
+      "recommendation": "一般"
+    },
+    {
+      "platform": "pdd",
+      "platform_name": "拼多多",
+      "platform_color": "#e02e24",
+      "name": "Logitech MX Keys",
+      "price": 738.75,
+      "original_price": 1206.76,
+      "sales_count": 5268,
+      "shop_name": "Lo工厂店",
+      "shop_rating": 4.7,
+      "url": "https://mobile.yangkeduo.com/search_result.html?search_key=键盘",
+      "comments_count": 787,
+      "shipping": "包邮",
+      "tags": [
+        "降价38%"
+      ],
+      "score": 58.4,
+      "recommendation": "可以考虑"
+    },
+    {
+      "platform": "pdd",
+      "platform_name": "拼多多",
+      "platform_color": "#e02e24",
+      "name": "雷蛇 BlackWidow V4 绿轴",
+      "price": 751.12,
+      "original_price": 1173.93,
+      "sales_count": 1070,
+      "shop_name": "雷蛇官方旗舰店",
+      "shop_rating": 4.2,
+      "url": "https://mobile.yangkeduo.com/search_result.html?search_key=键盘",
+      "comments_count": 103,
+      "shipping": "包邮",
+      "tags": [
+        "降价36%",
+        "官方"
+      ],
+      "score": 42.0,
+      "recommendation": "一般"
+    },
+    {
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "platform_color": "#ff5000",
+      "name": "Logitech MX Keys",
+      "price": 821.05,
+      "original_price": 1265.42,
+      "sales_count": 5241,
+      "shop_name": "Lo旗舰店",
+      "shop_rating": 4.5,
+      "url": "https://s.taobao.com/search?q=键盘",
+      "comments_count": 725,
+      "shipping": "包邮",
+      "tags": [
+        "降价35%",
+        "官方"
+      ],
+      "score": 50.9,
+      "recommendation": "可以考虑"
+    },
+    {
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "platform_color": "#ff5000",
+      "name": "雷蛇 BlackWidow V4 绿轴",
+      "price": 1053.46,
+      "original_price": 1223.53,
+      "sales_count": 322,
+      "shop_name": "雷蛇旗舰店",
+      "shop_rating": 4.7,
+      "url": "https://s.taobao.com/search?q=键盘",
+      "comments_count": 21,
+      "shipping": "包邮",
+      "tags": [
+        "官方"
+      ],
+      "score": 40.5,
+      "recommendation": "一般"
+    },
+    {
+      "platform": "jd",
+      "platform_name": "京东",
+      "platform_color": "#e4393c",
+      "name": "Logitech MX Keys",
+      "price": 1087.38,
+      "original_price": 1200.17,
+      "sales_count": 6467,
+      "shop_name": "京东自营",
+      "shop_rating": 4.4,
+      "url": "https://search.jd.com/Search?keyword=键盘",
+      "comments_count": 379,
+      "shipping": "包邮",
+      "tags": [
+        "自营"
+      ],
+      "score": 42.4,
+      "recommendation": "一般"
+    },
+    {
+      "platform": "jd",
+      "platform_name": "京东",
+      "platform_color": "#e4393c",
+      "name": "雷蛇 BlackWidow V4 绿轴",
+      "price": 1136.54,
+      "original_price": 1356.88,
+      "sales_count": 28267,
+      "shop_name": "雷蛇数码专营店",
+      "shop_rating": 4.7,
+      "url": "https://search.jd.com/Search?keyword=键盘",
+      "comments_count": 3916,
+      "shipping": "包邮",
+      "tags": [
+        "热销",
+        "降价16%"
+      ],
+      "score": 54.7,
+      "recommendation": "可以考虑"
+    },
+    {
+      "platform": "pdd",
+      "platform_name": "拼多多",
+      "platform_color": "#e02e24",
+      "name": "罗技 G913 TKL",
+      "price": 1209.02,
+      "original_price": 1369.5,
+      "sales_count": 1993,
+      "shop_name": "罗技折扣店",
+      "shop_rating": 4.3,
+      "url": "https://mobile.yangkeduo.com/search_result.html?search_key=键盘",
+      "comments_count": 110,
+      "shipping": "包邮",
+      "tags": [],
+      "score": 25.7,
+      "recommendation": "一般"
+    },
+    {
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "platform_color": "#ff5000",
+      "name": "罗技 G913 TKL",
+      "price": 1336.57,
+      "original_price": 1654.72,
+      "sales_count": 383,
+      "shop_name": "罗技全球购",
+      "shop_rating": 4.6,
+      "url": "https://s.taobao.com/search?q=键盘",
+      "comments_count": 52,
+      "shipping": "包邮",
+      "tags": [
+        "降价19%"
+      ],
+      "score": 34.0,
+      "recommendation": "一般"
+    },
+    {
+      "platform": "jd",
+      "platform_name": "京东",
+      "platform_color": "#e4393c",
+      "name": "罗技 G913 TKL",
+      "price": 1669.25,
+      "original_price": 1760.99,
+      "sales_count": 27782,
+      "shop_name": "罗技旗舰店",
+      "shop_rating": 4.4,
+      "url": "https://search.jd.com/Search?keyword=键盘",
+      "comments_count": 2123,
+      "shipping": "包邮",
+      "tags": [
+        "热销",
+        "官方"
+      ],
+      "score": 28.5,
+      "recommendation": "一般"
+    }
+  ]
+}

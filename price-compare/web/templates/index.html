@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>电商价格对比工具</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  background: #f0f2f5;
+  color: #333;
+  min-height: 100vh;
+}
+.header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 28px 0 24px;
+  text-align: center;
+  box-shadow: 0 2px 12px rgba(102, 126, 234, 0.3);
+}
+.header h1 { font-size: 28px; font-weight: 700; margin-bottom: 6px; }
+.header p { font-size: 14px; opacity: 0.85; }
+.container { max-width: 1320px; margin: 0 auto; padding: 20px; }
+.search-bar {
+  background: white;
+  border-radius: 12px;
+  padding: 20px 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.search-bar input[type="text"] {
+  flex: 1;
+  min-width: 200px;
+  padding: 10px 16px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+.search-bar input[type="text"]:focus { border-color: #667eea; }
+.search-bar .platform-tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.platform-tag {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  cursor: pointer;
+  border: 2px solid #e0e0e0;
+  background: white;
+  transition: all 0.2s;
+  user-select: none;
+}
+.platform-tag.active-jd { background: #e4393c; color: white; border-color: #e4393c; }
+.platform-tag.active-taobao { background: #ff5000; color: white; border-color: #ff5000; }
+.platform-tag.active-pdd { background: #e02e24; color: white; border-color: #e02e24; }
+.btn {
+  padding: 10px 28px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.btn-primary {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+}
+.btn-primary:hover { transform: translateY(-1px); box-shadow: 0 4px 12px rgba(102,126,234,0.4); }
+.btn-primary:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+  margin-bottom: 20px;
+}
+.stat-card {
+  background: white;
+  border-radius: 10px;
+  padding: 18px 20px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+}
+.stat-card .label { font-size: 13px; color: #888; margin-bottom: 4px; }
+.stat-card .value { font-size: 24px; font-weight: 700; color: #333; }
+.charts-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+@media (max-width: 768px) { .charts-row { grid-template-columns: 1fr; } }
+.chart-card {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+}
+.chart-card h3 { font-size: 16px; margin-bottom: 14px; color: #555; }
+.chart-wrap { position: relative; height: 300px; }
+.chart-wrap canvas { width: 100% !important; }
+.table-section {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  margin-bottom: 20px;
+  overflow-x: auto;
+}
+.table-section h3 { font-size: 16px; margin-bottom: 14px; color: #555; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid #f0f0f0; white-space: nowrap; }
+th { background: #fafafa; font-weight: 600; color: #666; position: sticky; top: 0; }
+tr:hover { background: #f8f9ff; }
+.price { font-weight: 700; color: #e4393c; }
+.original-price { color: #999; text-decoration: line-through; font-size: 12px; }
+.platform-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  color: white;
+  font-weight: 600;
+}
+.platform-badge.jd { background: #e4393c; }
+.platform-badge.taobao { background: #ff5000; }
+.platform-badge.pdd { background: #e02e24; }
+.score-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.score-high { background: #f6ffed; color: #52c41a; border: 1px solid #b7eb8f; }
+.score-mid { background: #fffbe6; color: #faad14; border: 1px solid #ffe58f; }
+.score-low { background: #fff2f0; color: #ff4d4f; border: 1px solid #ffccc7; }
+.recommend-section {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  margin-bottom: 20px;
+}
+.recommend-section h3 { font-size: 16px; margin-bottom: 14px; color: #555; }
+.recommend-list { display: flex; flex-wrap: wrap; gap: 12px; }
+.recommend-item {
+  flex: 1;
+  min-width: 220px;
+  padding: 16px;
+  border-radius: 10px;
+  border: 2px solid #f0f0f0;
+  transition: all 0.2s;
+}
+.recommend-item:hover { border-color: #667eea; box-shadow: 0 2px 8px rgba(102,126,234,0.15); }
+.recommend-item.rank-1 { border-color: #ffd700; background: #fffdf0; }
+.recommend-item.rank-2 { border-color: #c0c0c0; background: #fafafa; }
+.recommend-item.rank-3 { border-color: #cd7f32; background: #fdf5f0; }
+.recommend-item .rec-rank { font-size: 20px; margin-bottom: 6px; }
+.recommend-item .rec-name { font-weight: 600; font-size: 14px; margin-bottom: 4px; }
+.recommend-item .rec-meta { font-size: 12px; color: #888; }
+.recommend-item .rec-price { font-size: 18px; font-weight: 700; color: #e4393c; margin: 6px 0; }
+.loading {
+  display: none;
+  text-align: center;
+  padding: 40px;
+  color: #888;
+}
+.loading.active { display: block; }
+.spinner {
+  display: inline-block;
+  width: 36px; height: 36px;
+  border: 3px solid #f0f0f0;
+  border-top-color: #667eea;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  margin-bottom: 10px;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: #aaa;
+}
+.empty-state .icon { font-size: 48px; margin-bottom: 12px; }
+.tags { display: flex; gap: 4px; flex-wrap: wrap; }
+.tag {
+  display: inline-block;
+  padding: 1px 6px;
+  border-radius: 3px;
+  font-size: 11px;
+  background: #f0f0f0;
+  color: #666;
+}
+.demo-banner {
+  background: #fffbe6;
+  border: 1px solid #ffe58f;
+  border-radius: 10px;
+  padding: 12px 20px;
+  margin-bottom: 20px;
+  font-size: 13px;
+  color: #ad8b00;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>电商商品价格对比工具</h1>
+  <p>京东 · 淘宝 · 拼多多 ｜ 价格采集 · 横向对比 · 智能推荐</p>
+</div>
+
+<div class="container">
+  <div class="search-bar">
+    <input type="text" id="keywordInput" placeholder="输入商品关键词，如：手机、耳机、键盘..." value="手机">
+    <div class="platform-tags">
+      <span class="platform-tag active-jd" data-platform="jd">京东</span>
+      <span class="platform-tag active-taobao" data-platform="taobao">淘宝</span>
+      <span class="platform-tag active-pdd" data-platform="pdd">拼多多</span>
+    </div>
+    <button class="btn btn-primary" id="searchBtn">开始搜索</button>
+  </div>
+
+  <div class="demo-banner" id="demoBanner">
+    💡 当前为示例数据（关键词：手机），输入新关键词点击搜索即可实时查询。
+  </div>
+
+  <div class="loading" id="loading">
+    <div class="spinner"></div>
+    <div>正在从多个平台采集数据...</div>
+  </div>
+
+  <div id="results">
+    <div class="stats-row" id="statsRow"></div>
+    <div class="charts-row">
+      <div class="chart-card">
+        <h3>平台价格对比</h3>
+        <div class="chart-wrap"><canvas id="platformChart"></canvas></div>
+      </div>
+      <div class="chart-card">
+        <h3>价格区间分布</h3>
+        <div class="chart-wrap"><canvas id="distChart"></canvas></div>
+      </div>
+    </div>
+    <div class="recommend-section" id="recommendSection">
+      <h3>性价比推荐</h3>
+      <div class="recommend-list" id="recommendList"></div>
+    </div>
+    <div class="table-section">
+      <h3>全部商品列表（按价格从低到高排序）</h3>
+      <div style="overflow-x:auto">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th><th>平台</th><th>商品名称</th><th>价格</th><th>原价</th>
+              <th>销量</th><th>店铺</th><th>评分</th><th>标签</th><th>推荐</th>
+            </tr>
+          </thead>
+          <tbody id="productTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+let platformChart = null;
+let distChart = null;
+const PLATFORM_COLORS = { jd: '#e4393c', taobao: '#ff5000', pdd: '#e02e24' };
+
+function formatPrice(p) {
+  if (p >= 10000) return (p / 10000).toFixed(1) + '万';
+  if (p >= 1000) return p.toFixed(0);
+  return p.toFixed(2);
+}
+
+function getScoreClass(score) {
+  if (score >= 80) return 'score-high';
+  if (score >= 60) return 'score-mid';
+  return 'score-low';
+}
+
+function renderStats(stats) {
+  document.getElementById('statsRow').innerHTML = `
+    <div class="stat-card"><div class="label">采集商品数</div><div class="value">${stats.count}</div></div>
+    <div class="stat-card"><div class="label">最低价格</div><div class="value" style="color:#52c41a">¥${stats.min_price.toFixed(2)}</div></div>
+    <div class="stat-card"><div class="label">最高价格</div><div class="value" style="color:#e4393c">¥${stats.max_price.toFixed(2)}</div></div>
+    <div class="stat-card"><div class="label">平均价格</div><div class="value">¥${stats.mean_price.toFixed(2)}</div></div>
+    <div class="stat-card"><div class="label">中位数价格</div><div class="value">¥${stats.median_price.toFixed(2)}</div></div>
+  `;
+}
+
+function renderPlatformChart(breakdown) {
+  const ctx = document.getElementById('platformChart').getContext('2d');
+  if (platformChart) platformChart.destroy();
+  platformChart = new Chart(ctx, {
+    type: 'bar',
+    data: {
+      labels: breakdown.map(b => b.platform_name),
+      datasets: [
+        { label: '最低价 (¥)', data: breakdown.map(b => b.min_price), backgroundColor: breakdown.map(b => PLATFORM_COLORS[b.platform]), borderRadius: 6 },
+        { label: '均价 (¥)', data: breakdown.map(b => b.avg_price), backgroundColor: breakdown.map(b => PLATFORM_COLORS[b.platform] + '80'), borderRadius: 6 },
+      ]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: { legend: { position: 'bottom' } },
+      scales: { y: { beginAtZero: false, ticks: { callback: v => '¥' + v } } }
+    }
+  });
+}
+
+function renderDistChart(distribution) {
+  const ctx = document.getElementById('distChart').getContext('2d');
+  if (distChart) distChart.destroy();
+  distChart = new Chart(ctx, {
+    type: 'bar',
+    data: {
+      labels: distribution.map(d => d.range),
+      datasets: [{ label: '商品数量', data: distribution.map(d => d.count), backgroundColor: '#667eea', borderRadius: 4 }]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: { legend: { display: false } },
+      scales: { y: { ticks: { stepSize: 1 } } }
+    }
+  });
+}
+
+function renderRecommendations(recs) {
+  const container = document.getElementById('recommendList');
+  container.innerHTML = recs.map((r, i) => {
+    const rankClass = i < 3 ? `rank-${i+1}` : '';
+    const medal = ['🥇','🥈','🥉'][i] || '⭐';
+    return `
+      <div class="recommend-item ${rankClass}">
+        <div class="rec-rank">${medal}</div>
+        <div class="rec-name">${r.name}</div>
+        <div class="rec-meta">${r.platform} · 评分 ${r.score} · ${r.recommendation}</div>
+        <div class="rec-price">¥${r.price.toFixed(2)}</div>
+        <div class="tags">${(r.tags||[]).map(t => `<span class="tag">${t}</span>`).join('')}</div>
+      </div>`;
+  }).join('');
+}
+
+function renderTable(products) {
+  const tbody = document.getElementById('productTableBody');
+  tbody.innerHTML = products.map((p, i) => `
+    <tr>
+      <td>${i+1}</td>
+      <td><span class="platform-badge ${p.platform}">${p.platform_name}</span></td>
+      <td>${p.name}</td>
+      <td class="price">¥${p.price.toFixed(2)}</td>
+      <td class="original-price">¥${p.original_price.toFixed(2)}</td>
+      <td>${formatPrice(p.sales_count)}</td>
+      <td>${p.shop_name} ${p.shop_rating}</td>
+      <td>${p.shop_rating}</td>
+      <td><div class="tags">${(p.tags||[]).map(t => `<span class="tag">${t}</span>`).join('')}</div></td>
+      <td><span class="score-badge ${getScoreClass(p.score)}">${p.recommendation}</span></td>
+    </tr>
+  `).join('');
+}
+
+function renderAll(data) {
+  renderStats(data.stats);
+  renderPlatformChart(data.platform_breakdown);
+  renderDistChart(data.price_distribution);
+  renderRecommendations(data.top_recommendations);
+  renderTable(data.products);
+  document.getElementById('demoBanner').style.display = 'none';
+}
+
+async function doSearch() {
+  const keyword = document.getElementById('keywordInput').value.trim();
+  if (!keyword) return;
+  const platforms = Array.from(document.querySelectorAll('.platform-tag'))
+    .filter(el => el.classList.contains('active-jd') || el.classList.contains('active-taobao') || el.classList.contains('active-pdd'))
+    .map(el => el.dataset.platform).join(',');
+  document.getElementById('loading').classList.add('active');
+  document.getElementById('searchBtn').disabled = true;
+  try {
+    const resp = await fetch('/api/search', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({keyword, platforms, max_results: 20})
+    });
+    const data = await resp.json();
+    if (data.error) { alert(data.error); return; }
+    renderAll(data);
+  } catch(e) {
+    alert('请求失败: ' + e.message);
+  } finally {
+    document.getElementById('loading').classList.remove('active');
+    document.getElementById('searchBtn').disabled = false;
+  }
+}
+
+async function loadSample() {
+  try {
+    const resp = await fetch('/api/sample');
+    const data = await resp.json();
+    if (data.error) return;
+    renderAll(data);
+  } catch(e) {}
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  loadSample();
+
+  document.getElementById('searchBtn').addEventListener('click', doSearch);
+  document.getElementById('keywordInput').addEventListener('keydown', e => {
+    if (e.key === 'Enter') doSearch();
+  });
+
+  document.querySelectorAll('.platform-tag').forEach(tag => {
+    tag.addEventListener('click', () => {
+      const p = tag.dataset.platform;
+      tag.classList.toggle('active-' + p);
+    });
+  });
+});
+</script>
+</body>
+</html>
