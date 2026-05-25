@@ -1,0 +1,998 @@
+{
+  "keyword": "手机",
+  "stats": {
+    "count": 45,
+    "min_price": 2469.0,
+    "max_price": 12261.84,
+    "mean_price": 5675.3,
+    "median_price": 5028.14,
+    "std_price": 2194.84
+  },
+  "platform_breakdown": [
+    {
+      "platform": "pdd",
+      "platform_name": "拼多多",
+      "count": 15,
+      "min_price": 2469.0,
+      "avg_price": 4748.87
+    },
+    {
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "count": 15,
+      "min_price": 3032.86,
+      "avg_price": 5597.1
+    },
+    {
+      "platform": "jd",
+      "platform_name": "京东",
+      "count": 15,
+      "min_price": 3869.19,
+      "avg_price": 6679.93
+    }
+  ],
+  "price_distribution": [
+    {
+      "range": "2469-3285",
+      "count": 6
+    },
+    {
+      "range": "3285-4101",
+      "count": 6
+    },
+    {
+      "range": "4101-4917",
+      "count": 8
+    },
+    {
+      "range": "4917-5733",
+      "count": 6
+    },
+    {
+      "range": "5733-6549",
+      "count": 8
+    },
+    {
+      "range": "6549-7365",
+      "count": 1
+    },
+    {
+      "range": "7365-8181",
+      "count": 5
+    },
+    {
+      "range": "8181-8998",
+      "count": 2
+    },
+    {
+      "range": "8998-9814",
+      "count": 0
+    },
+    {
+      "range": "9814-10630",
+      "count": 1
+    },
+    {
+      "range": "10630-11446",
+      "count": 1
+    },
+    {
+      "range": "11446-12262",
+      "count": 1
+    }
+  ],
+  "top_recommendations": [
+    {
+      "name": "小米 14 Pro 256GB",
+      "platform": "拼多多",
+      "price": 3920.34,
+      "score": 70.9,
+      "recommendation": "推荐",
+      "tags": [
+        "热销",
+        "降价34%"
+      ]
+    },
+    {
+      "name": "真我 GT5 Pro 256GB",
+      "platform": "拼多多",
+      "price": 2469.0,
+      "score": 66.8,
+      "recommendation": "推荐",
+      "tags": [
+        "降价33%",
+        "官方"
+      ]
+    },
+    {
+      "name": "华为 Mate 60 256GB",
+      "platform": "拼多多",
+      "price": 3685.61,
+      "score": 65.7,
+      "recommendation": "推荐",
+      "tags": [
+        "热销",
+        "降价37%"
+      ]
+    },
+    {
+      "name": "iPhone 15 128GB",
+      "platform": "拼多多",
+      "price": 4713.4,
+      "score": 62.8,
+      "recommendation": "可以考虑",
+      "tags": [
+        "热销",
+        "降价24%"
+      ]
+    },
+    {
+      "name": "真我 GT5 Pro 256GB",
+      "platform": "京东",
+      "price": 3921.19,
+      "score": 61.4,
+      "recommendation": "可以考虑",
+      "tags": [
+        "自营"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "platform": "pdd",
+      "platform_name": "拼多多",
+      "platform_color": "#e02e24",
+      "name": "真我 GT5 Pro 256GB",
+      "price": 2469.0,
+      "original_price": 3732.71,
+      "sales_count": 907,
+      "shop_name": "真我官方旗舰店",
+      "shop_rating": 4.7,
+      "url": "https://mobile.yangkeduo.com/search_result.html?search_key=手机",
+      "comments_count": 58,
+      "shipping": "包邮",
+      "tags": [
+        "降价33%",
+        "官方"
+      ],
+      "score": 66.8,
+      "recommendation": "推荐"
+    },
+    {
+      "platform": "pdd",
+      "platform_name": "拼多多",
+      "platform_color": "#e02e24",
+      "name": "红米 K70 Pro 256GB",
+      "price": 2911.17,
+      "original_price": 3473.83,
+      "sales_count": 5145,
+      "shop_name": "红米折扣店",
+      "shop_rating": 4.7,
+      "url": "https://mobile.yangkeduo.com/search_result.html?search_key=手机",
+      "comments_count": 511,
+      "shipping": "包邮",
+      "tags": [
+        "降价16%"
+      ],
+      "score": 59.2,
+      "recommendation": "可以考虑"
+    },
+    {
+      "platform": "pdd",
+      "platform_name": "拼多多",
+      "platform_color": "#e02e24",
+      "name": "小米 14 128GB",
+      "price": 2973.4,
+      "original_price": 4270.07,
+      "sales_count": 1741,
+      "shop_name": "小米工厂店",
+      "shop_rating": 4.4,
+      "url": "https://mobile.yangkeduo.com/search_result.html?search_key=手机",
+      "comments_count": 258,
+      "shipping": "包邮",
+      "tags": [
+        "降价30%"
+      ],
+      "score": 56.8,
+      "recommendation": "可以考虑"
+    },
+    {
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "platform_color": "#ff5000",
+      "name": "红米 K70 Pro 256GB",
+      "price": 3032.86,
+      "original_price": 3332.07,
+      "sales_count": 225,
+      "shop_name": "红米旗舰店",
+      "shop_rating": 4.5,
+      "url": "https://s.taobao.com/search?q=手机",
+      "comments_count": 19,
+      "shipping": "包邮",
+      "tags": [
+        "官方"
+      ],
+      "score": 48.6,
+      "recommendation": "一般"
+    },
+    {
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "platform_color": "#ff5000",
+      "name": "真我 GT5 Pro 256GB",
+      "price": 3067.03,
+      "original_price": 3442.7,
+      "sales_count": 10377,
+      "shop_name": "真我专营店",
+      "shop_rating": 4.6,
+      "url": "https://s.taobao.com/search?q=手机",
+      "comments_count": 528,
+      "shipping": "包邮",
+      "tags": [
+        "热销"
+      ],
+      "score": 54.3,
+      "recommendation": "可以考虑"
+    },
+    {
+      "platform": "pdd",
+      "platform_name": "拼多多",
+      "platform_color": "#e02e24",
+      "name": "一加 12 256GB",
+      "price": 3117.16,
+      "original_price": 4833.78,
+      "sales_count": 342,
+      "shop_name": "一加工厂店",
+      "shop_rating": 4.4,
+      "url": "https://mobile.yangkeduo.com/search_result.html?search_key=手机",
+      "comments_count": 44,
+      "shipping": "包邮",
+      "tags": [
+        "降价35%"
+      ],
+      "score": 56.0,
+      "recommendation": "可以考虑"
+    },
+    {
+      "platform": "pdd",
+      "platform_name": "拼多多",
+      "platform_color": "#e02e24",
+      "name": "华为 Mate 60 256GB",
+      "price": 3685.61,
+      "original_price": 5937.78,
+      "sales_count": 16742,
+      "shop_name": "华为优选店",
+      "shop_rating": 4.7,
+      "url": "https://mobile.yangkeduo.com/search_result.html?search_key=手机",
+      "comments_count": 1103,
+      "shipping": "包邮",
+      "tags": [
+        "热销",
+        "降价37%"
+      ],
+      "score": 65.7,
+      "recommendation": "推荐"
+    },
+    {
+      "platform": "jd",
+      "platform_name": "京东",
+      "platform_color": "#e4393c",
+      "name": "红米 K70 Pro 256GB",
+      "price": 3869.19,
+      "original_price": 4147.65,
+      "sales_count": 7234,
+      "shop_name": "红米专卖店",
+      "shop_rating": 4.4,
+      "url": "https://search.jd.com/Search?keyword=手机",
+      "comments_count": 728,
+      "shipping": "包邮",
+      "tags": [],
+      "score": 43.1,
+      "recommendation": "一般"
+    },
+    {
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "platform_color": "#ff5000",
+      "name": "OPPO Find X7 256GB",
+      "price": 3912.12,
+      "original_price": 5014.18,
+      "sales_count": 456,
+      "shop_name": "OP全球购",
+      "shop_rating": 4.8,
+      "url": "https://s.taobao.com/search?q=手机",
+      "comments_count": 66,
+      "shipping": "包邮",
+      "tags": [
+        "降价21%"
+      ],
+      "score": 60.3,
+      "recommendation": "可以考虑"
+    },
+    {
+      "platform": "pdd",
+      "platform_name": "拼多多",
+      "platform_color": "#e02e24",
+      "name": "小米 14 Pro 256GB",
+      "price": 3920.34,
+      "original_price": 5969.01,
+      "sales_count": 73404,
+      "shop_name": "小米优选店",
+      "shop_rating": 4.5,
+      "url": "https://mobile.yangkeduo.com/search_result.html?search_key=手机",
+      "comments_count": 10564,
+      "shipping": "包邮",
+      "tags": [
+        "热销",
+        "降价34%"
+      ],
+      "score": 70.9,
+      "recommendation": "推荐"
+    },
+    {
+      "platform": "jd",
+      "platform_name": "京东",
+      "platform_color": "#e4393c",
+      "name": "真我 GT5 Pro 256GB",
+      "price": 3921.19,
+      "original_price": 4091.26,
+      "sales_count": 322,
+      "shop_name": "京东自营",
+      "shop_rating": 4.8,
+      "url": "https://search.jd.com/Search?keyword=手机",
+      "comments_count": 21,
+      "shipping": "包邮",
+      "tags": [
+        "自营"
+      ],
+      "score": 61.4,
+      "recommendation": "可以考虑"
+    },
+    {
+      "platform": "pdd",
+      "platform_name": "拼多多",
+      "platform_color": "#e02e24",
+      "name": "OPPO Find X7 256GB",
+      "price": 4082.44,
+      "original_price": 4727.72,
+      "sales_count": 7493,
+      "shop_name": "OP优选店",
+      "shop_rating": 4.5,
+      "url": "https://mobile.yangkeduo.com/search_result.html?search_key=手机",
+      "comments_count": 522,
+      "shipping": "包邮",
+      "tags": [],
+      "score": 48.7,
+      "recommendation": "一般"
+    },
+    {
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "platform_color": "#ff5000",
+      "name": "一加 12 256GB",
+      "price": 4452.97,
+      "original_price": 4765.62,
+      "sales_count": 14693,
+      "shop_name": "一加旗舰店",
+      "shop_rating": 4.6,
+      "url": "https://s.taobao.com/search?q=手机",
+      "comments_count": 1718,
+      "shipping": "包邮",
+      "tags": [
+        "热销",
+        "官方"
+      ],
+      "score": 48.1,
+      "recommendation": "一般"
+    },
+    {
+      "platform": "pdd",
+      "platform_name": "拼多多",
+      "platform_color": "#e02e24",
+      "name": "荣耀 Magic6 Pro 256GB",
+      "price": 4507.04,
+      "original_price": 6583.33,
+      "sales_count": 456,
+      "shop_name": "荣耀折扣店",
+      "shop_rating": 4.1,
+      "url": "https://mobile.yangkeduo.com/search_result.html?search_key=手机",
+      "comments_count": 46,
+      "shipping": "包邮",
+      "tags": [
+        "降价31%"
+      ],
+      "score": 42.8,
+      "recommendation": "一般"
+    },
+    {
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "platform_color": "#ff5000",
+      "name": "小米 14 128GB",
+      "price": 4510.51,
+      "original_price": 4689.89,
+      "sales_count": 305,
+      "shop_name": "小米旗舰店",
+      "shop_rating": 4.6,
+      "url": "https://s.taobao.com/search?q=手机",
+      "comments_count": 42,
+      "shipping": "包邮",
+      "tags": [
+        "官方"
+      ],
+      "score": 43.5,
+      "recommendation": "一般"
+    },
+    {
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "platform_color": "#ff5000",
+      "name": "vivo X100 Pro 512GB",
+      "price": 4533.94,
+      "original_price": 5294.87,
+      "sales_count": 260,
+      "shop_name": "vi专营店",
+      "shop_rating": 4.8,
+      "url": "https://s.taobao.com/search?q=手机",
+      "comments_count": 14,
+      "shipping": "包邮",
+      "tags": [],
+      "score": 54.3,
+      "recommendation": "可以考虑"
+    },
+    {
+      "platform": "jd",
+      "platform_name": "京东",
+      "platform_color": "#e4393c",
+      "name": "小米 14 128GB",
+      "price": 4546.66,
+      "original_price": 4804.68,
+      "sales_count": 26250,
+      "shop_name": "小米旗舰店",
+      "shop_rating": 4.5,
+      "url": "https://search.jd.com/Search?keyword=手机",
+      "comments_count": 1888,
+      "shipping": "包邮",
+      "tags": [
+        "热销",
+        "官方"
+      ],
+      "score": 46.7,
+      "recommendation": "一般"
+    },
+    {
+      "platform": "pdd",
+      "platform_name": "拼多多",
+      "platform_color": "#e02e24",
+      "name": "iPhone 15 128GB",
+      "price": 4713.4,
+      "original_price": 6256.6,
+      "sales_count": 19724,
+      "shop_name": "iP工厂店",
+      "shop_rating": 4.8,
+      "url": "https://mobile.yangkeduo.com/search_result.html?search_key=手机",
+      "comments_count": 1400,
+      "shipping": "包邮",
+      "tags": [
+        "热销",
+        "降价24%"
+      ],
+      "score": 62.8,
+      "recommendation": "可以考虑"
+    },
+    {
+      "platform": "jd",
+      "platform_name": "京东",
+      "platform_color": "#e4393c",
+      "name": "OPPO Find X7 256GB",
+      "price": 4737.74,
+      "original_price": 4929.69,
+      "sales_count": 390,
+      "shop_name": "京东自营",
+      "shop_rating": 4.5,
+      "url": "https://search.jd.com/Search?keyword=手机",
+      "comments_count": 53,
+      "shipping": "包邮",
+      "tags": [
+        "自营"
+      ],
+      "score": 50.0,
+      "recommendation": "可以考虑"
+    },
+    {
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "platform_color": "#ff5000",
+      "name": "华为 Mate 60 256GB",
+      "price": 4834.06,
+      "original_price": 6035.64,
+      "sales_count": 7516,
+      "shop_name": "华为旗舰店",
+      "shop_rating": 4.6,
+      "url": "https://s.taobao.com/search?q=手机",
+      "comments_count": 866,
+      "shipping": "包邮",
+      "tags": [
+        "降价19%",
+        "官方"
+      ],
+      "score": 51.9,
+      "recommendation": "可以考虑"
+    },
+    {
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "platform_color": "#ff5000",
+      "name": "小米 14 Pro 256GB",
+      "price": 4942.95,
+      "original_price": 5885.86,
+      "sales_count": 11208,
+      "shop_name": "小米小店",
+      "shop_rating": 4.8,
+      "url": "https://s.taobao.com/search?q=手机",
+      "comments_count": 617,
+      "shipping": "包邮",
+      "tags": [
+        "热销",
+        "降价16%"
+      ],
+      "score": 55.9,
+      "recommendation": "可以考虑"
+    },
+    {
+      "platform": "pdd",
+      "platform_name": "拼多多",
+      "platform_color": "#e02e24",
+      "name": "vivo X100 Pro 512GB",
+      "price": 5003.17,
+      "original_price": 5659.71,
+      "sales_count": 1865,
+      "shop_name": "vi官方旗舰店",
+      "shop_rating": 4.2,
+      "url": "https://mobile.yangkeduo.com/search_result.html?search_key=手机",
+      "comments_count": 169,
+      "shipping": "包邮",
+      "tags": [
+        "官方"
+      ],
+      "score": 34.9,
+      "recommendation": "一般"
+    },
+    {
+      "platform": "jd",
+      "platform_name": "京东",
+      "platform_color": "#e4393c",
+      "name": "一加 12 256GB",
+      "price": 5028.14,
+      "original_price": 5268.11,
+      "sales_count": 1458,
+      "shop_name": "一加旗舰店",
+      "shop_rating": 4.4,
+      "url": "https://search.jd.com/Search?keyword=手机",
+      "comments_count": 150,
+      "shipping": "包邮",
+      "tags": [
+        "官方"
+      ],
+      "score": 36.7,
+      "recommendation": "一般"
+    },
+    {
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "platform_color": "#ff5000",
+      "name": "iPhone 15 128GB",
+      "price": 5226.92,
+      "original_price": 6800.46,
+      "sales_count": 10321,
+      "shop_name": "iP旗舰店",
+      "shop_rating": 4.9,
+      "url": "https://s.taobao.com/search?q=手机",
+      "comments_count": 1046,
+      "shipping": "包邮",
+      "tags": [
+        "服务好",
+        "热销",
+        "降价23%"
+      ],
+      "score": 61.0,
+      "recommendation": "可以考虑"
+    },
+    {
+      "platform": "pdd",
+      "platform_name": "拼多多",
+      "platform_color": "#e02e24",
+      "name": "华为 Mate 60 Pro 256GB",
+      "price": 5320.49,
+      "original_price": 8240.96,
+      "sales_count": 183,
+      "shop_name": "华为官方旗舰店",
+      "shop_rating": 4.7,
+      "url": "https://mobile.yangkeduo.com/search_result.html?search_key=手机",
+      "comments_count": 27,
+      "shipping": "包邮",
+      "tags": [
+        "降价35%",
+        "官方"
+      ],
+      "score": 56.5,
+      "recommendation": "可以考虑"
+    },
+    {
+      "platform": "jd",
+      "platform_name": "京东",
+      "platform_color": "#e4393c",
+      "name": "小米 14 Pro 512GB",
+      "price": 5542.36,
+      "original_price": 5849.53,
+      "sales_count": 7749,
+      "shop_name": "小米专卖店",
+      "shop_rating": 4.6,
+      "url": "https://search.jd.com/Search?keyword=手机",
+      "comments_count": 1113,
+      "shipping": "包邮",
+      "tags": [],
+      "score": 42.1,
+      "recommendation": "一般"
+    },
+    {
+      "platform": "jd",
+      "platform_name": "京东",
+      "platform_color": "#e4393c",
+      "name": "vivo X100 Pro 512GB",
+      "price": 5895.84,
+      "original_price": 6357.39,
+      "sales_count": 226,
+      "shop_name": "vi旗舰店",
+      "shop_rating": 4.7,
+      "url": "https://search.jd.com/Search?keyword=手机",
+      "comments_count": 28,
+      "shipping": "包邮",
+      "tags": [
+        "官方"
+      ],
+      "score": 43.1,
+      "recommendation": "一般"
+    },
+    {
+      "platform": "jd",
+      "platform_name": "京东",
+      "platform_color": "#e4393c",
+      "name": "荣耀 Magic6 Pro 256GB",
+      "price": 6159.88,
+      "original_price": 6638.95,
+      "sales_count": 27626,
+      "shop_name": "荣耀旗舰店",
+      "shop_rating": 5.0,
+      "url": "https://search.jd.com/Search?keyword=手机",
+      "comments_count": 2276,
+      "shipping": "包邮",
+      "tags": [
+        "服务好",
+        "热销",
+        "官方"
+      ],
+      "score": 56.0,
+      "recommendation": "可以考虑"
+    },
+    {
+      "platform": "jd",
+      "platform_name": "京东",
+      "platform_color": "#e4393c",
+      "name": "华为 Mate 60 256GB",
+      "price": 6256.1,
+      "original_price": 6572.19,
+      "sales_count": 28267,
+      "shop_name": "华为数码专营店",
+      "shop_rating": 4.7,
+      "url": "https://search.jd.com/Search?keyword=手机",
+      "comments_count": 3916,
+      "shipping": "包邮",
+      "tags": [
+        "热销"
+      ],
+      "score": 46.3,
+      "recommendation": "一般"
+    },
+    {
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "platform_color": "#ff5000",
+      "name": "荣耀 Magic6 Pro 256GB",
+      "price": 6269.6,
+      "original_price": 6594.85,
+      "sales_count": 2064,
+      "shop_name": "荣耀全球购",
+      "shop_rating": 5.0,
+      "url": "https://s.taobao.com/search?q=手机",
+      "comments_count": 241,
+      "shipping": "包邮",
+      "tags": [
+        "服务好"
+      ],
+      "score": 49.3,
+      "recommendation": "一般"
+    },
+    {
+      "platform": "pdd",
+      "platform_name": "拼多多",
+      "platform_color": "#e02e24",
+      "name": "华为 P70 Pro 256GB",
+      "price": 6282.41,
+      "original_price": 6889.19,
+      "sales_count": 3864,
+      "shop_name": "华为优选店",
+      "shop_rating": 4.4,
+      "url": "https://mobile.yangkeduo.com/search_result.html?search_key=手机",
+      "comments_count": 279,
+      "shipping": "包邮",
+      "tags": [],
+      "score": 34.9,
+      "recommendation": "一般"
+    },
+    {
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "platform_color": "#ff5000",
+      "name": "华为 P70 Pro 256GB",
+      "price": 6309.14,
+      "original_price": 7025.9,
+      "sales_count": 329,
+      "shop_name": "华为旗舰店",
+      "shop_rating": 4.4,
+      "url": "https://s.taobao.com/search?q=手机",
+      "comments_count": 21,
+      "shipping": "包邮",
+      "tags": [
+        "官方"
+      ],
+      "score": 34.7,
+      "recommendation": "一般"
+    },
+    {
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "platform_color": "#ff5000",
+      "name": "华为 Mate 60 Pro 512GB",
+      "price": 6398.98,
+      "original_price": 7305.67,
+      "sales_count": 1468,
+      "shop_name": "华为全球购",
+      "shop_rating": 4.7,
+      "url": "https://s.taobao.com/search?q=手机",
+      "comments_count": 191,
+      "shipping": "包邮",
+      "tags": [],
+      "score": 44.1,
+      "recommendation": "一般"
+    },
+    {
+      "platform": "pdd",
+      "platform_name": "拼多多",
+      "platform_color": "#e02e24",
+      "name": "iPhone 15 Pro 256GB",
+      "price": 6526.97,
+      "original_price": 9226.22,
+      "sales_count": 453,
+      "shop_name": "iP折扣店",
+      "shop_rating": 4.2,
+      "url": "https://mobile.yangkeduo.com/search_result.html?search_key=手机",
+      "comments_count": 63,
+      "shipping": "包邮",
+      "tags": [
+        "降价29%"
+      ],
+      "score": 38.0,
+      "recommendation": "一般"
+    },
+    {
+      "platform": "jd",
+      "platform_name": "京东",
+      "platform_color": "#e4393c",
+      "name": "iPhone 15 256GB",
+      "price": 6642.23,
+      "original_price": 7083.42,
+      "sales_count": 316,
+      "shop_name": "iP旗舰店",
+      "shop_rating": 4.9,
+      "url": "https://search.jd.com/Search?keyword=手机",
+      "comments_count": 26,
+      "shipping": "包邮",
+      "tags": [
+        "服务好",
+        "官方"
+      ],
+      "score": 45.4,
+      "recommendation": "一般"
+    },
+    {
+      "platform": "pdd",
+      "platform_name": "拼多多",
+      "platform_color": "#e02e24",
+      "name": "三星 Galaxy S24 Ultra 512GB",
+      "price": 7586.89,
+      "original_price": 11053.83,
+      "sales_count": 1331,
+      "shop_name": "三星工厂店",
+      "shop_rating": 4.5,
+      "url": "https://mobile.yangkeduo.com/search_result.html?search_key=手机",
+      "comments_count": 139,
+      "shipping": "包邮",
+      "tags": [
+        "降价31%"
+      ],
+      "score": 43.1,
+      "recommendation": "一般"
+    },
+    {
+      "platform": "jd",
+      "platform_name": "京东",
+      "platform_color": "#e4393c",
+      "name": "iPhone 15 Pro 256GB",
+      "price": 7682.47,
+      "original_price": 8473.78,
+      "sales_count": 432,
+      "shop_name": "京东自营",
+      "shop_rating": 4.3,
+      "url": "https://search.jd.com/Search?keyword=手机",
+      "comments_count": 51,
+      "shipping": "包邮",
+      "tags": [
+        "自营"
+      ],
+      "score": 36.6,
+      "recommendation": "一般"
+    },
+    {
+      "platform": "jd",
+      "platform_name": "京东",
+      "platform_color": "#e4393c",
+      "name": "华为 P70 Pro 512GB",
+      "price": 7776.7,
+      "original_price": 7929.25,
+      "sales_count": 219,
+      "shop_name": "华为旗舰店",
+      "shop_rating": 4.5,
+      "url": "https://search.jd.com/Search?keyword=手机",
+      "comments_count": 29,
+      "shipping": "包邮",
+      "tags": [
+        "官方"
+      ],
+      "score": 28.1,
+      "recommendation": "一般"
+    },
+    {
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "platform_color": "#ff5000",
+      "name": "iPhone 15 Pro 256GB",
+      "price": 7850.46,
+      "original_price": 8904.2,
+      "sales_count": 1704,
+      "shop_name": "iP小店",
+      "shop_rating": 4.4,
+      "url": "https://s.taobao.com/search?q=手机",
+      "comments_count": 179,
+      "shipping": "包邮",
+      "tags": [],
+      "score": 30.3,
+      "recommendation": "一般"
+    },
+    {
+      "platform": "pdd",
+      "platform_name": "拼多多",
+      "platform_color": "#e02e24",
+      "name": "iPhone 15 Pro Max 512GB",
+      "price": 8133.53,
+      "original_price": 9997.65,
+      "sales_count": 4266,
+      "shop_name": "iP折扣店",
+      "shop_rating": 4.6,
+      "url": "https://mobile.yangkeduo.com/search_result.html?search_key=手机",
+      "comments_count": 232,
+      "shipping": "包邮",
+      "tags": [
+        "降价18%"
+      ],
+      "score": 38.8,
+      "recommendation": "一般"
+    },
+    {
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "platform_color": "#ff5000",
+      "name": "三星 Galaxy S24 Ultra 512GB",
+      "price": 8409.65,
+      "original_price": 10779.56,
+      "sales_count": 220,
+      "shop_name": "三星专营店",
+      "shop_rating": 4.3,
+      "url": "https://s.taobao.com/search?q=手机",
+      "comments_count": 19,
+      "shipping": "包邮",
+      "tags": [
+        "降价21%"
+      ],
+      "score": 30.3,
+      "recommendation": "一般"
+    },
+    {
+      "platform": "jd",
+      "platform_name": "京东",
+      "platform_color": "#e4393c",
+      "name": "华为 Mate 60 Pro 256GB",
+      "price": 8993.89,
+      "original_price": 9085.63,
+      "sales_count": 27782,
+      "shop_name": "华为旗舰店",
+      "shop_rating": 4.4,
+      "url": "https://search.jd.com/Search?keyword=手机",
+      "comments_count": 2123,
+      "shipping": "包邮",
+      "tags": [
+        "热销",
+        "官方"
+      ],
+      "score": 26.2,
+      "recommendation": "一般"
+    },
+    {
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "platform_color": "#ff5000",
+      "name": "iPhone 15 Pro Max 256GB",
+      "price": 10205.36,
+      "original_price": 10492.81,
+      "sales_count": 56365,
+      "shop_name": "iP全球购",
+      "shop_rating": 4.7,
+      "url": "https://s.taobao.com/search?q=手机",
+      "comments_count": 6836,
+      "shipping": "包邮",
+      "tags": [
+        "热销"
+      ],
+      "score": 36.9,
+      "recommendation": "一般"
+    },
+    {
+      "platform": "jd",
+      "platform_name": "京东",
+      "platform_color": "#e4393c",
+      "name": "iPhone 15 Pro Max 128GB",
+      "price": 10884.67,
+      "original_price": 10997.46,
+      "sales_count": 6467,
+      "shop_name": "京东自营",
+      "shop_rating": 4.4,
+      "url": "https://search.jd.com/Search?keyword=手机",
+      "comments_count": 379,
+      "shipping": "包邮",
+      "tags": [
+        "自营"
+      ],
+      "score": 25.1,
+      "recommendation": "一般"
+    },
+    {
+      "platform": "jd",
+      "platform_name": "京东",
+      "platform_color": "#e4393c",
+      "name": "三星 Galaxy S24 Ultra 512GB",
+      "price": 12261.84,
+      "original_price": 12410.53,
+      "sales_count": 686,
+      "shop_name": "三星数码专营店",
+      "shop_rating": 5.0,
+      "url": "https://search.jd.com/Search?keyword=手机",
+      "comments_count": 86,
+      "shipping": "包邮",
+      "tags": [
+        "服务好"
+      ],
+      "score": 25.7,
+      "recommendation": "一般"
+    }
+  ]
+}
